@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/main.css">
+</head>
+
+<body>
+    <!-- <h1>Hello, World!</h1> -->
+    <main>
+
+        <div id="top"></div>
+
+        <div class="sidepar closed">
+            <div class="section-none">
+                <div class="first-none">
+                    <p id="nowPlaying">Now Playing</p>
+                    <p id="popular">Popular</p>
+                    <p id="topRated">Top Rated</p>
+                    <p id="trending">Trending</p>
+                    <!-- <p id="contact">Contact Us</p> -->
+                    <a href="#contactSection" class="contact-link">Contact Us</a>
+
+
+                </div>
+                <div class="second-none">
+                    <div class="icons">
+                        <i class="fa-solid fa-facebook"></i>
+                        <i class="fa-brands fa-twitter"></i>
+                        <i class="fa-brands fa-instagram"></i>
+                    </div>
+                    <p>Copyright Â© 2019 All Rights Reserved.</p>
+                </div>
+
+
+            </div>
+            <div class="sidepar-first">
+                <div class="top">
+                    <!-- <i class="fa-solid fa-magnifying-glass"></i> -->
+                    <img src="img/images.png" alt="photo" class="">
+                </div>
+
+                <div class="middle">
+                    <i class="fa-solid fa-bars" id="toggleSidebar"></i>
+
+                </div>
+
+                <div class="bottom">
+                    <i class="fa-solid fa-globe"></i>
+                    <i class="fa-solid fa-share-nodes"></i>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="search">
+            <input type="text" id="searchInput" placeholder="Search">
+
+        </div>
+
+        <div class="container my-4">
+            <div class="row" id="movies-row">
+                <!-- cards هتيجي هنا من JS -->
+
+                <!-- <div class="col-md-4 col-sm-6 mb-4">
+                    <div class="card movie-card">
+                        <img src="images/movie1.jpg" class="card-img-top" alt="movie">
+                        <div class="card-body">
+                            <h5 class="card-title">Movie Title</h5>
+                            <p class="card-text">Movie description...</p>
+                        </div>
+                    </div>
+                </div> -->
+
+            </div>
+        </div>
+
+        <div class="contact-section" id="contactSection">
+            <h2>Contact Us</h2>
+
+            <form class="contact-form">
+                <div class="form-row">
+                    <input type="text" placeholder="Enter Your Name" required>
+                    <input type="email" placeholder="Enter Your Email" required>
+                </div>
+
+                <div class="form-row">
+                    <input type="text" placeholder="Enter Your Phone" required>
+                    <input type="number" placeholder="Enter Your Age" required>
+                </div>
+
+                <div class="form-row">
+                    <input type="password" placeholder="Enter Your Password" required>
+                    <input type="password" placeholder="Enter Your Repassword" required>
+                </div>
+
+                <button type="submit" class="submit-btn">Submit</button>
+            </form>
+        </div>
+
+
+        <a href="#top" class="scroll-top">
+            <i class="fa-solid fa-arrow-up"></i>
+        </a>
+
+
+
+    </main>
+
+
+    <script src="js/main.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
